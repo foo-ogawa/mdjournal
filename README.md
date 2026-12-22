@@ -1,3 +1,7 @@
+> **保守を終了しました。** 入力の扱いに安全でない点があるため、使用しないでください。
+>
+> **This project is no longer maintained.** It handles input in an unsafe way. Please do not use it.
+
 # mdJournal
 
 **Markdown日報を視覚的に管理するダッシュボードアプリケーション**
